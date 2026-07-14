@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Lemon Restaurant</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 60px auto; padding: 0 20px; color: #333; }
+        h1 { color: #f4a226; }
+        h2 { color: #495e57; }
+        ul { line-height: 2; }
+        code { background: #f0f0f0; padding: 2px 6px; border-radius: 3px; }
+    </style>
+</head>
+<body>
+    <h1>Welcome to Little Lemon</h1>
+    <p>A family-owned Mediterranean restaurant focused on traditional recipes served with a modern twist.</p>
+
+    <h2>API Endpoints</h2>
+    <ul>
+        <li><code>GET /api/menu-items/</code> — Browse the menu (public)</li>
+        <li><code>POST /api/menu-items/</code> — Add a menu item (auth required)</li>
+        <li><code>GET /api/bookings/</code> — View bookings (auth required)</li>
+        <li><code>POST /api/bookings/</code> — Make a booking (auth required)</li>
+        <li><code>POST /auth/users/</code> — Register a new user</li>
+        <li><code>POST /auth/token/login/</code> — Obtain auth token</li>
+        <li><code>POST /auth/token/logout/</code> — Revoke auth token</li>
+    </ul>
+</body>
+</html>
